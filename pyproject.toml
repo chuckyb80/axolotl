@@ -49,7 +49,7 @@ dependencies = [
     "nvidia-ml-py==12.560.30",
     "art",
     "tensorboard",
-    "python-dotenv==1.0.1",
+    "python-dotenv==1.2.2",
 
     # Remote filesystems
     "s3fs==2025.10.0",
@@ -107,7 +107,7 @@ deepspeed = [
     "deepspeed-kernels",
 ]
 mamba-ssm = [
-    "mamba-ssm==1.2.0.post1",
+    "mamba-ssm==2.2.6.post3",
     "causal_conv1d",
 ]
 auto-gptq = [
